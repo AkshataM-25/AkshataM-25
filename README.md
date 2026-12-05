@@ -1,4 +1,4 @@
-```html
+
 <!-- ================= PROFILE HEADER ================= -->
 
 <p align="center">
@@ -219,4 +219,3 @@ I am a Computer Engineering student at Pimpri Chinchwad College of Engineering, 
 <p align="center">
   <i>Always curious, always learning, and always building. 🚀</i>
 </p>
-```

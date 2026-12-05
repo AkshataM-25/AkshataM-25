@@ -1,4 +1,4 @@
- 
+<h1 align="center">Hi, I'm Akshata Majgaonkar 👋</h1>
 
 <h3 align="center">
   Computer Engineering Student | Software Developer

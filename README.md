@@ -79,7 +79,7 @@ I am a Computer Engineering student at Pimpri Chinchwad College of Engineering, 
 
 ### Junior Design Engineer Intern
 **SingleSource Electronics, Pune**  
-*May 2025 – June 2026*
+*May 2025 – Present*
 
 - Developed Python-based End-of-Line (EOL) testing applications for three automotive lighting systems and one charger-pin testing system.
 - Implemented Arduino–Python serial communication for hardware-software integration.

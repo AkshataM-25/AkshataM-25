@@ -1,11 +1,4 @@
-
-<!-- ================= PROFILE HEADER ================= -->
-
-<p align="center">
-  <img src="assets/profile.jpg" width="160" alt="Akshata Majgaonkar" />
-</p>
-
-<h1 align="center">Hi, I'm Akshata Majgaonkar 👋</h1>
+ 
 
 <h3 align="center">
   Computer Engineering Student | Software Developer

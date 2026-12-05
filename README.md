@@ -132,7 +132,7 @@ I am a Computer Engineering student at Pimpri Chinchwad College of Engineering, 
 - Worked on interface validation and feature implementation.
 - Project copyright registered with the Government of India.
 
-### 5. Virtual Mouse Using Hand Gestures
+### 5. [Virtual Mouse Using Hand Gestures](https://github.com/AkshataM-25/virtual-mouse-computer-vision)
 **Python | OpenCV | MediaPipe**
 
 - Developed a real-time virtual mouse using hand gesture recognition.
